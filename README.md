@@ -10,7 +10,7 @@
 
 ## 🌐 Live Demo
 
-**Website:** https:/agrimall.vercel.app/dashboard
+**Website:** https://agrimall.vercel.app/dashboard
 
 ## 📌 About the Project
 
