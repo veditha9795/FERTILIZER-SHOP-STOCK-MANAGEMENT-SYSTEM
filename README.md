@@ -1,3 +1,7 @@
+#Team Members-Prerana P Chavadi
+             -Reema Firdos K
+             -Namala Chandra Veditha
+             -Rakshitha P
 # 🌱 AgriMall – Fertilizer Shop Stock Management System
 
 **A web-based inventory management system designed to simplify and automate the daily operations of fertilizer shops.**
